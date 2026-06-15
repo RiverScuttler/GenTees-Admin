@@ -189,6 +189,12 @@
     .sidebar.collapsed .logout-btn span {
       display: none;
     }
+    .logo-text::before{
+      content: "GenTees";
+    }
+    .sidebar.collapsed .logo-text::before{
+      content: "GT";
+    }
 
     .main-content {
       flex: 1;
@@ -759,7 +765,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="logo-section">
         <div class="logo">
-          <div class="logo-text">GenTees</div>
+          <div class="logo-text"></div>
           <div class="logo-subtitle">Admin</div>
         </div>
       </div>
